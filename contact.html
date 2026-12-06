@@ -1,43 +1,163 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us | PREPONIX</title>
-<style>
-body{font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;margin:0;line-height:1.7}
-main{max-width:700px;margin:35px auto;padding:25px;background:white;border-radius:12px}
-h1,h2{color:#142b4d}
-a{color:#087c60}
-.btn{display:inline-block;background:#20bd83;color:#071b25;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:bold}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#081C23" />
+  <title>PREPONIX — Contact Us | Official Support</title>
+  <link rel="canonical" href="https://www.preponix.in/contact.html" />
+  <link rel="icon" type="image/png" href="preponix-logo.png" />
+  <link rel="alternate icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --navy-950: #051318; --navy-900: #081C23; --navy-800: #0E2F3A; --navy-700: #1B4957;
+      --gold-600: #8C6D14; --gold-500: #B8962E; --gold-400: #D4AF37; --gold-300: #F0D26C;
+      --bg: #F4F7FA; --surface: #FFFFFF; --surface-soft: #F9F4E7; --border: #D2DCE6;
+      --text-main: #0A1520; --text-body: #1E293B; --heading-color: #0E2F3A; --eyebrow-color: #8C6D14;
+      --shadow-card: 0 12px 32px rgba(8, 28, 35, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #041015; --surface: #0A2029; --surface-soft: #0E2A35; --border: rgba(212, 175, 55, 0.38);
+        --text-main: #FFFFFF; --text-body: #E6EEF5; --heading-color: #F5DF90; --eyebrow-color: #F0D26C;
+        --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.45);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg); color: var(--text-main); line-height: 1.68;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden;
+    }
+    .logo-medal {
+      display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
+      overflow: hidden; flex-shrink: 0; background: #0E2F3A; border: 2px solid #D4AF37;
+    }
+    .logo-medal img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.06); }
+    .logo-medal svg { width: 100%; height: 100%; display: none; }
+    .topbar { background-color: #071920; border-bottom: 2px solid #D4AF37; position: sticky; top: 0; z-index: 60; }
+    .topbar-inner { max-width: 980px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: #FFFFFF; text-decoration: none; }
+    .brand-title { font-family: "Cinzel", serif; font-size: 19px; font-weight: 800; letter-spacing: 2px; color: #FFFFFF; line-height: 1.05; }
+    .brand-sub { font-size: 9.5px; font-weight: 700; letter-spacing: 0.9px; color: #F0D26C; text-transform: uppercase; }
+    .lang-switch { display: inline-flex; background: #0E2F3A; border: 1.5px solid #D4AF37; border-radius: 999px; padding: 3px; gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 11.5px; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer; }
+    .lang-btn.active { background: linear-gradient(135deg, #F0D26C 0%, #D4AF37 100%); color: #051318; }
+    .wrap { max-width: 900px; margin: 28px auto; padding: 0 16px; }
+    .wall-stage { position: relative; padding-left: 14px; border-left: 3px solid rgba(212, 175, 55, 0.55); }
+    .wall-slot { overflow: hidden; }
+    .wall-emerge { opacity: 0; transform: translate3d(-36px, 14px, 0); transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease-out; }
+    .wall-emerge.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+    @media (prefers-reduced-motion: reduce) { .wall-emerge { opacity: 1; transform: none; transition: none; } }
+    .card { background-color: var(--surface); border: 1px solid var(--border); border-top: 4px solid #D4AF37; border-radius: 18px; padding: 28px 24px; box-shadow: var(--shadow-card); }
+    .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.3px; color: var(--eyebrow-color); text-transform: uppercase; margin-bottom: 4px; }
+    h1 { color: var(--heading-color); font-size: 24px; font-weight: 800; margin-bottom: 10px; }
+    h2 { color: var(--heading-color); font-size: 17px; font-weight: 800; margin-top: 20px; margin-bottom: 8px; border-left: 3px solid #D4AF37; padding-left: 10px; }
+    p, li { color: var(--text-body); font-size: 14px; margin-bottom: 7px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    .box { background-color: var(--surface-soft); border: 1px solid var(--border); border-left: 4px solid #D4AF37; padding: 16px 20px; border-radius: 12px; margin: 16px 0; }
+    .box p { color: var(--text-main); margin-bottom: 6px; }
+    .box p:last-child { margin-bottom: 0; }
+    .nav { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 16px; font-size: 13.5px; }
+    .nav a { color: var(--heading-color); font-weight: 700; text-decoration: none; }
+    .nav a:hover { text-decoration: underline; }
+    footer { background: #051318; color: #E2E8F0; padding: 26px 20px; border-top: 2px solid #D4AF37; margin-top: 32px; text-align: center; font-size: 13px; }
+    .hidden-lang { display: none !important; }
+  </style>
 </head>
 <body>
-<main>
-<h1>Contact Us – PREPONIX</h1>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="logo-medal" style="width:40px;height:40px;">
+          <img src="preponix-logo.png" alt="PREPONIX Official Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+          <svg viewBox="0 0 128 128" aria-hidden="true">
+            <circle cx="64" cy="64" r="61" fill="#0E2F3A" stroke="#D4AF37" stroke-width="6"/>
+            <path d="M64 38 C48 38 39 50 41 64 C42 74 50 82 51 90 H77 C78 82 86 74 87 64 C89 50 80 38 64 38 Z" fill="#D4AF37"/>
+            <polygon points="64,17 97,30 64,42 31,30" fill="#081C23" stroke="#F0D26C" stroke-width="2"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">PREPONIX</div>
+          <div class="brand-sub">UPSC PRELIMS • ARTIFICIAL EXAM</div>
+        </div>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button class="lang-btn active" data-set-lang="all" onclick="setSiteLang('all')">हिंदी + EN</button>
+        <button class="lang-btn" data-set-lang="hi" onclick="setSiteLang('hi')">हिंदी</button>
+        <button class="lang-btn" data-set-lang="en" onclick="setSiteLang('en')">English</button>
+      </div>
+    </div>
+  </header>
 
-<p>PREPONIX BY SANYAM KUMAR में आपका स्वागत है। हमारी ऑनलाइन शैक्षिक सेवाओं, मॉक टेस्ट, भुगतान या किसी अन्य समस्या के लिए हमसे संपर्क करें।</p>
+  <main class="wrap">
+    <div class="wall-stage">
+      <div class="wall-slot">
+        <div class="card wall-emerge">
+          <div class="eyebrow">Official Merchant &amp; Candidate Support</div>
+          <h1>Contact Us (संपर्क करें)</h1>
 
-<h2>Business / Operator Details</h2>
-<p><strong>Business Name:</strong> PREPONIX BY SANYAM KUMAR</p>
+          <p class="lang-en">For online mock test queries, Razorpay payment/refund assistance, account help, or account deletion requests, please contact us using the official details below:</p>
+          <p class="lang-hi">ऑनलाइन मॉक टेस्ट जानकारी, Razorpay पेमेंट/रिफंड सहायता, अकाउंट मदद या खाता हटाने के अनुरोध के लिए नीचे दिए गए आधिकारिक माध्यम से संपर्क करें:</p>
 
-<h2>Customer Support</h2>
-<p><strong>Email:</strong> preponix.app@gmail.com</p>
+          <div class="box">
+            <p><strong>Merchant / Legal Entity Name:</strong> PREPONIX BY SANYAM KUMAR</p>
+            <p><strong>Platform &amp; Service:</strong> PREPONIX — UPSC Prelims Artificial Exam (Online Mock Tests &amp; All India Rank)</p>
+            <p><strong>Official Website:</strong> https://www.preponix.in</p>
+            <p><strong>Official Support Email:</strong> preponix.app@gmail.com</p>
+            <p><strong>Support Hours:</strong> Monday to Saturday, 10:00 AM – 6:00 PM IST</p>
+            <p><strong>Response Timeline:</strong> Within 24–48 business hours</p>
+            <p><strong>Country of Operation:</strong> India</p>
+          </div>
 
-<p>किसी भी सहायता के लिए नीचे दिए गए बटन से हमें ईमेल भेजें।</p>
+          <h2>Payment &amp; Billing Support / पेमेंट एवं रिफंड सहायता</h2>
+          <ul>
+            <li class="lang-en">Always mention your <strong>Candidate Roll Number</strong>, registered email ID, and <strong>Razorpay Payment ID / Transaction Reference</strong> when emailing about Test #1 (₹39) or Test #2 (₹59).</li>
+            <li class="lang-hi">Test #1 (₹39) या Test #2 (₹59) के भुगतान संबंधी किसी भी प्रश्न के लिए ईमेल में अपना <strong>Candidate Roll Number</strong>, रजिस्टर्ड ईमेल और <strong>Razorpay Payment ID</strong> अवश्य लिखें।</li>
+          </ul>
 
-<a class="btn" href="mailto:preponix.app@gmail.com?subject=PREPONIX%20Support">Email Us</a>
+          <h2>In-App Support / ऐप के अंदर सहायता</h2>
+          <p class="lang-en">Registered students can also raise a ticket directly inside the PREPONIX Android APK under <strong>Profile &rarr; Complaint Box</strong>.</p>
+          <p class="lang-hi">पंजीकृत छात्र PREPONIX Android APK के अंदर <strong>Profile &rarr; शिकायत पेटी (Complaint Box)</strong> से भी सीधे अपनी शिकायत भेज सकते हैं।</p>
 
-<h2>हमारी सेवाएँ</h2>
-<p>UPSC Prelims Online Mock Tests, Demo Tests और डिजिटल परीक्षा अभ्यास।</p>
+          <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="refund-policy.html">Refund &amp; Delivery</a>
+            <a href="delete-account.html">Account Deletion</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 
-<h2>महत्वपूर्ण लिंक</h2>
-<p><a href="privacy-policy.html">Privacy Policy</a></p>
-<p><a href="terms-and-conditions.html">Terms & Conditions</a></p>
-<p><a href="refund-policy.html">Refund Policy</a></p>
-<p><a href="delete-account.html">Delete Account</a></p>
+  <footer>
+    &copy; 2026 PREPONIX BY SANYAM KUMAR &bull; https://www.preponix.in &bull; preponix.app@gmail.com
+  </footer>
 
-<p><a href="index.html">मुख्य वेबसाइट पर वापस जाएँ</a></p>
-</main>
+  <script>
+    function setSiteLang(lang) {
+      localStorage.setItem('preponix_lang', lang);
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.setLang === lang));
+      document.querySelectorAll('.lang-hi').forEach(el => el.classList.toggle('hidden-lang', lang === 'en'));
+      document.querySelectorAll('.lang-en').forEach(el => el.classList.toggle('hidden-lang', lang === 'hi'));
+    }
+    const saved = localStorage.getItem('preponix_lang');
+    if (saved === 'hi' || saved === 'en' || saved === 'all') setSiteLang(saved);
+
+    const items = document.querySelectorAll('.wall-emerge');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0.01 });
+      items.forEach(el => obs.observe(el));
+    } else { items.forEach(el => el.classList.add('is-visible')); }
+  </script>
 </body>
 </html>
