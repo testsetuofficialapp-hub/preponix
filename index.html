@@ -1,602 +1,1063 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PREPONIX — UPSC Prelims Artificial Exam | Real Pattern &amp; All India Rank</title>
+  <meta name="description" content="PREPONIX Android APK: Real UPSC Prelims pattern online mock tests (Hindi + English) with All India Rank (AIR). Test #1 (30 days before UPSC — ₹39) &amp; Test #2 (10 days before UPSC — ₹59)." />
+  <link rel="canonical" href="https://www.preponix.in/" />
+  <meta property="og:title" content="PREPONIX — UPSC Prelims Artificial Exam" />
+  <meta property="og:description" content="Real UPSC Pattern Online Mock Tests &amp; All India Rank inside PREPONIX Android APK. Test #1: ₹39 | Test #2: ₹59." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.preponix.in/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #051318;
+      --navy-900: #081C23;
+      --navy-800: #0E2F3A;
+      --navy-700: #1B4957;
+      --gold-600: #9E7E1E;
+      --gold-500: #B8962E;
+      --gold-400: #D4AF37;
+      --gold-300: #E8CA69;
+      --gold-100: #F9F4E7;
+      --bg: #F4F7F9;
+      --surface: #FFFFFF;
+      --border: #DDE5EC;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --success: #10B981;
+      --radius-xl: 22px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --shadow-card: 0 12px 34px rgba(8, 28, 35, 0.08);
+      --shadow-hero: 0 24px 60px rgba(5, 19, 24, 0.45);
+    }
 
-<title>PREPONIX | UPSC Prelims Artificial Examination</title>
-<meta name="description" content="PREPONIX by Sanyam Kumar offers UPSC Prelims Artificial Online Mock Examinations with real exam pattern and All India Rank.">
-<meta name="theme-color" content="#081C23">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.preponix.in/">
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
-<meta property="og:title" content="PREPONIX | UPSC Prelims Mock Examination">
-<meta property="og:description" content="Practice UPSC Prelims with PREPONIX Artificial Examinations.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.preponix.in/">
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
 
-<style>
-:root {
-  --dark:#081C23;
-  --teal:#0E2F3A;
-  --highlight:#1B4957;
-  --gold:#D4AF37;
-  --gold2:#B8962E;
-  --soft:#F9F4E7;
-  --bg:#F6F8FA;
-  --white:#FFFFFF;
-  --border:#E2E8F0;
-  --text:#0F172A;
-  --muted:#475569;
-  --success:#10B981;
-}
+    .topbar {
+      background: rgba(8, 28, 35, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1.5px solid rgba(212, 175, 55, 0.45);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
 
-* { box-sizing:border-box; }
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
 
-body {
-  margin:0;
-  font-family:Arial, "Noto Sans Devanagari", sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.7;
-}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+    }
 
-a { text-decoration:none; }
+    .brand-title {
+      font-family: "Cinzel", serif;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2.2px;
+      line-height: 1.05;
+    }
 
-header {
-  background:var(--dark);
-  color:white;
-  padding:13px 5%;
-  border-bottom:2px solid var(--gold);
-}
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--gold-400);
+      text-transform: uppercase;
+    }
 
-.nav {
-  max-width:1150px;
-  margin:auto;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  flex-wrap:wrap;
-}
+    .nav-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
 
-.brand {
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13.5px;
+    }
 
-.logo {
-  width:49px;
-  height:49px;
-  flex-shrink:0;
-}
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
 
-.brand-name {
-  color:var(--gold);
-  font-size:21px;
-  font-weight:800;
-  letter-spacing:1.5px;
-  line-height:1.2;
-}
+    .nav-links a:hover { color: var(--gold-300); }
 
-.brand-sub {
-  color:#E2E8F0;
-  font-size:10px;
-  letter-spacing:1.5px;
-}
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
 
-.language {
-  background:var(--teal);
-  border:1px solid var(--gold);
-  color:white;
-  padding:9px 14px;
-  border-radius:25px;
-  font-weight:bold;
-  cursor:pointer;
-}
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.88);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
 
-.language span { color:var(--gold); }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--gold-300) 0%, var(--gold-400) 100%);
+      color: var(--navy-950);
+    }
 
-.hero {
-  background:linear-gradient(135deg,var(--dark),var(--teal),var(--highlight));
-  color:white;
-  text-align:center;
-  padding:65px 18px 75px;
-}
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 22%, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0) 48%),
+        radial-gradient(circle at 15% 85%, rgba(27, 73, 87, 0.55) 0%, rgba(8, 28, 35, 0) 50%),
+        linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 45%, var(--navy-800) 100%);
+      color: #fff;
+      padding: 54px 20px 64px;
+      border-bottom: 3px solid var(--gold-400);
+    }
 
-.hero-inner {
-  max-width:850px;
-  margin:auto;
-}
+    .hero-grid {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 38px;
+    }
 
-.tag {
-  display:inline-block;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  border-radius:30px;
-  padding:5px 15px;
-  font-size:13px;
-  margin-bottom:15px;
-}
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold-300);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
 
-h1 {
-  font-size:clamp(30px,6vw,48px);
-  line-height:1.2;
-  margin:10px 0;
-}
+    .kicker-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+    }
 
-.hero p {
-  color:#E2E8F0;
-  font-size:16px;
-  margin:15px auto 25px;
-  max-width:680px;
-}
+    .hero h1 {
+      font-family: "Cinzel", serif;
+      font-size: clamp(34px, 5vw, 52px);
+      font-weight: 900;
+      letter-spacing: 2.5px;
+      line-height: 1.08;
+      margin-bottom: 10px;
+      background: linear-gradient(180deg, #FFFFFF 20%, #E8CA69 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
 
-.btn {
-  display:inline-block;
-  background:linear-gradient(135deg,var(--gold),var(--gold2));
-  color:var(--dark);
-  padding:13px 25px;
-  border-radius:30px;
-  font-weight:800;
-  box-shadow:0 5px 18px #0003;
-  margin:7px;
-}
+    .hero-subtitle {
+      font-size: clamp(15px, 2vw, 18px);
+      font-weight: 700;
+      color: var(--gold-300);
+      margin-bottom: 16px;
+      letter-spacing: 0.3px;
+    }
 
-.btn-outline {
-  background:transparent;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  box-shadow:none;
-}
+    .hero-desc {
+      font-size: 15.5px;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 580px;
+      margin-bottom: 24px;
+    }
 
-.container {
-  max-width:1100px;
-  margin:auto;
-  padding:42px 17px;
-}
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
 
-.section-title {
-  text-align:center;
-  margin-bottom:27px;
-}
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 13px 24px;
+      background: linear-gradient(135deg, var(--gold-300) 0%, var(--gold-400) 55%, var(--gold-500) 100%);
+      color: var(--navy-950);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 800;
+      border-radius: 13px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
 
-.section-title h2 {
-  font-size:27px;
-  color:var(--dark);
-  margin:0 0 7px;
-}
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(212, 175, 55, 0.28);
+    }
 
-.section-title p {
-  color:var(--muted);
-  margin:0;
-}
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 13px 22px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 700;
+      border-radius: 13px;
+      transition: background 0.18s ease;
+    }
 
-.cards {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:20px;
-}
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.13); }
 
-.card {
-  background:var(--white);
-  padding:27px 23px;
-  border:1px solid var(--border);
-  border-radius:17px;
-  box-shadow:0 7px 24px #0f172a0b;
-  text-align:center;
-}
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 560px;
+    }
 
-.card.featured {
-  background:var(--soft);
-  border:1.5px solid var(--gold);
-}
+    .metric-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
 
-.test-label {
-  color:var(--highlight);
-  font-size:13px;
-  font-weight:bold;
-  letter-spacing:1.5px;
-}
+    .metric-val {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--gold-300);
+      font-variant-numeric: tabular-nums;
+    }
 
-.price {
-  color:var(--gold2);
-  font-size:43px;
-  font-weight:900;
-  margin:8px 0;
-}
+    .metric-lbl {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.78);
+      font-weight: 600;
+    }
 
-.card h3 { margin:8px 0; }
+    .device-frame {
+      background: linear-gradient(160deg, #0D2730 0%, #071920 100%);
+      border: 2px solid rgba(212, 175, 55, 0.68);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: var(--shadow-hero);
+      position: relative;
+    }
 
-.card p { color:var(--muted); }
+    .device-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
 
-.info {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:16px;
-  padding:25px;
-  margin-top:25px;
-}
+    .device-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-.info h3 { color:var(--teal); }
+    .device-brand-name {
+      font-family: "Cinzel", serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 1.5px;
+    }
 
-.info ul {
-  padding-left:22px;
-  color:var(--muted);
-}
+    .device-badge {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid rgba(16, 185, 129, 0.6);
+      color: #6EE7B7;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
 
-.info li { margin:8px 0; }
+    .mini-plan {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
 
-.digital {
-  background:var(--dark);
-  color:white;
-  border-radius:17px;
-  padding:28px;
-  text-align:center;
-  margin-top:25px;
-}
+    .mini-plan:last-child { margin-bottom: 0; }
 
-.digital h2 { color:var(--gold); }
+    .mini-plan-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
 
-.digital p { color:#E2E8F0; }
+    .mini-tag {
+      background: var(--gold-400);
+      color: var(--navy-950);
+      font-size: 10px;
+      font-weight: 900;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.4px;
+    }
 
-.trust {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:12px;
-  margin-top:20px;
-}
+    .mini-price {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--gold-300);
+    }
 
-.trust span {
-  background:#ffffff12;
-  border:1px solid #D4AF3766;
-  border-radius:25px;
-  padding:7px 13px;
-  font-size:13px;
-}
+    .mini-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
 
-.apk {
-  background:var(--soft);
-  border:1px solid var(--gold);
-  border-radius:17px;
-  padding:27px;
-  text-align:center;
-  margin-top:25px;
-}
+    .mini-sub {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.78);
+    }
 
-.apk h2 { color:var(--dark); }
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
 
-.apk p { color:var(--muted); }
+    .section { margin-bottom: 52px; }
+    .section:last-child { margin-bottom: 12px; }
 
-.notice {
-  background:#F6F8FA;
-  border-left:4px solid var(--gold);
-  padding:13px;
-  margin-top:15px;
-  text-align:left;
-  color:var(--muted);
-  font-size:14px;
-}
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
 
-footer {
-  background:var(--dark);
-  color:white;
-  padding:35px 18px;
-  text-align:center;
-  border-top:3px solid var(--gold);
-}
+    .section-eyebrow {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      color: var(--gold-600);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
 
-footer a {
-  color:var(--gold);
-  margin:5px 9px;
-  display:inline-block;
-  font-size:14px;
-}
+    .section-header h2 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 800;
+      color: var(--navy-800);
+      line-height: 1.2;
+    }
 
-footer p {
-  color:#CBD5E1;
-  font-size:13px;
-}
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
 
-.email { color:var(--gold); }
+    .plan-card {
+      background: linear-gradient(150deg, var(--navy-900) 0%, var(--navy-800) 58%, var(--navy-700) 100%);
+      color: #fff;
+      border-radius: var(--radius-xl);
+      border: 2px solid var(--gold-400);
+      padding: 26px;
+      box-shadow: 0 16px 38px rgba(8, 28, 35, 0.18);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+    }
 
-@media(max-width:480px) {
-  .hero { padding:48px 16px 55px; }
-  .container { padding:32px 14px; }
-  .card { padding:23px 17px; }
-  .brand-name { font-size:18px; }
-}
-</style>
+    .plan-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .plan-tag {
+      background: var(--gold-400);
+      color: var(--navy-950);
+      font-size: 11px;
+      font-weight: 900;
+      padding: 5px 11px;
+      border-radius: 8px;
+      letter-spacing: 0.6px;
+    }
+
+    .plan-price-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(232, 202, 105, 0.65);
+      color: var(--gold-300);
+      font-size: 20px;
+      font-weight: 900;
+      padding: 4px 14px;
+      border-radius: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .plan-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .plan-desc {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .plan-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .plan-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 10px;
+    }
+
+    .plan-pill svg {
+      width: 15px;
+      height: 15px;
+      color: var(--gold-300);
+      flex-shrink: 0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-400);
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-100);
+      border: 1px solid rgba(184, 150, 46, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy-800);
+      margin-bottom: 14px;
+    }
+
+    .feature-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold-600);
+      margin-bottom: 4px;
+    }
+
+    .feature-card h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold-400);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--navy-800);
+      color: var(--gold-300);
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(8, 28, 35, 0.04);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--navy-800);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-500);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after { content: "−"; }
+
+    .faq-body {
+      padding: 0 20px 18px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .disclaimer-box {
+      background: var(--gold-100);
+      border: 1px solid rgba(184, 150, 46, 0.45);
+      border-left: 4px solid var(--gold-500);
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 13px;
+      color: var(--navy-800);
+    }
+
+    footer {
+      background: var(--navy-950);
+      color: rgba(255, 255, 255, 0.82);
+      padding: 34px 20px;
+      border-top: 2px solid var(--gold-400);
+      margin-top: 32px;
+    }
+
+    .footer-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13.5px;
+    }
+
+    .footer-links a {
+      color: var(--gold-300);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .footer-links a:hover { text-decoration: underline; }
+
+    .hidden-lang { display: none !important; }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .features-grid, .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 700px) {
+      .plans-grid, .features-grid, .steps-grid { grid-template-columns: 1fr; }
+      .hero-metrics { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
 </head>
-
 <body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <svg width="42" height="42" viewBox="0 0 128 128" aria-hidden="true">
+          <circle cx="64" cy="64" r="60" fill="#0E2F3A" stroke="#D4AF37" stroke-width="6"/>
+          <polygon points="64,25 100,41 64,56 28,41" fill="#D4AF37"/>
+          <path d="M41,47 L41,58 C41,65 87,65 87,58 L87,47 L64,57 Z" fill="#F9F4E7"/>
+          <path d="M64,66 C53,66 47,75 49,85 C50,90 55,94 56,98 L72,98 C73,94 78,90 79,85 C81,75 75,66 64,66 Z" fill="#D4AF37"/>
+        </svg>
+        <div>
+          <div class="brand-title">PREPONIX</div>
+          <div class="brand-sub">UPSC PRELIMS • ARTIFICIAL EXAM</div>
+        </div>
+      </a>
 
-<header>
-  <div class="nav">
-    <div class="brand">
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#plans">Exam Plans</a>
+          <a href="#highlights">Features</a>
+          <a href="#install">Download APK</a>
+          <a href="terms-and-conditions.html">Terms</a>
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-      <!-- PREPONIX INLINE SVG LOGO -->
-      <svg class="logo" viewBox="0 0 100 100"
-           xmlns="http://www.w3.org/2000/svg"
-           role="img" aria-label="PREPONIX Logo">
-        <circle cx="50" cy="50" r="46"
-                fill="#0E2F3A" stroke="#D4AF37" stroke-width="4"/>
-        <circle cx="50" cy="50" r="39"
-                fill="none" stroke="#D4AF37" stroke-width="1.5"/>
-        <path d="M50 17 C39 29 44 36 50 40 C56 33 60 26 50 17Z"
-              fill="#D4AF37"/>
-        <path d="M50 29 C43 39 46 44 50 47 C54 42 57 37 50 29Z"
-              fill="#F9F4E7"/>
-        <path d="M23 48 L50 37 L77 48 L50 59 Z"
-              fill="#D4AF37"/>
-        <path d="M35 53 L35 65 Q50 76 65 65 L65 53"
-              fill="none" stroke="#D4AF37" stroke-width="3"/>
-        <path d="M76 49 L76 65" stroke="#D4AF37" stroke-width="2"/>
-        <circle cx="76" cy="67" r="3" fill="#D4AF37"/>
-        <path d="M50 61 L50 72" stroke="#D4AF37" stroke-width="2"/>
-        <path d="M39 79 Q50 73 61 79"
-              fill="none" stroke="#D4AF37" stroke-width="2"/>
-      </svg>
-
-      <div>
-        <div class="brand-name">PREPONIX</div>
-        <div class="brand-sub">BY SANYAM KUMAR</div>
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" data-set-lang="all" onclick="setSiteLang('all')">हिंदी + EN</button>
+          <button class="lang-btn" data-set-lang="hi" onclick="setSiteLang('hi')">हिंदी</button>
+          <button class="lang-btn" data-set-lang="en" onclick="setSiteLang('en')">English</button>
+        </div>
       </div>
     </div>
+  </header>
 
-    <button class="language" onclick="toggleLanguage()"
-            aria-label="Change website language">
-      <span id="langLabel">English | हिंदी</span>
-    </button>
-  </div>
-</header>
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker">
+          <span class="kicker-dot"></span>
+          <span>PREPONIX ANDROID APK • VERSION 25.0</span>
+        </div>
 
-<main>
+        <h1>PREPONIX</h1>
+        <div class="hero-subtitle">UPSC Prelims • Artificial Exam • Real Pattern • All India Rank</div>
 
-<section class="hero">
-  <div class="hero-inner">
-    <span class="tag" data-en="UPSC PRELIMS ARTIFICIAL EXAMINATION"
-          data-hi="UPSC प्रारंभिक परीक्षा का कृत्रिम अभ्यास">UPSC PRELIMS ARTIFICIAL EXAMINATION</span>
+        <p class="hero-desc lang-hi">
+          UPSC Prelims की गंभीर तैयारी के लिए <strong>PREPONIX Android APK</strong> पर रियल एग्जाम पैटर्न ऑनलाइन मॉक टेस्ट (हिंदी + English) और सटीक All India Rank (AIR) प्राप्त करें।
+        </p>
+        <p class="hero-desc lang-en">
+          Experience real UPSC Prelims pattern online mock tests in Hindi &amp; English with nationwide All India Rank (AIR) analytics — exclusively inside the official <strong>PREPONIX Android APK</strong>.
+        </p>
 
-    <h1 data-en="Prepare Smarter for UPSC Prelims"
-        data-hi="UPSC Prelims की तैयारी करें और बेहतर अभ्यास करें">
-      Prepare Smarter for UPSC Prelims
-    </h1>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://github.com/testsetuofficialapp-hub/preponix/releases/latest/download/PREPONIX.apk">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download PREPONIX APK (v25.0)</span>
+          </a>
+          <a class="btn-outline" href="#plans">
+            <span class="lang-hi">टेस्ट प्लान देखें</span>
+            <span class="lang-en">View Test Plans</span>
+          </a>
+        </div>
 
-    <p data-en="Experience online artificial examinations based on the UPSC Prelims exam pattern, with All India Rank."
-       data-hi="UPSC Prelims परीक्षा पैटर्न पर आधारित ऑनलाइन कृत्रिम परीक्षाओं का अभ्यास करें और All India Rank प्राप्त करें।">
-      Experience online artificial examinations based on the UPSC Prelims exam pattern, with All India Rank.
-    </p>
+        <div class="hero-metrics">
+          <div class="metric-box">
+            <div class="metric-val">₹39 &amp; ₹59</div>
+            <div class="metric-lbl">2 Official Mock Tests</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">+2.00 / -0.66</div>
+            <div class="metric-lbl">Real UPSC Marking</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">AIR Live</div>
+            <div class="metric-lbl">All India Rank Hub</div>
+          </div>
+        </div>
+      </div>
 
-    <a class="btn" href="#tests"
-       data-en="Explore Examinations"
-       data-hi="परीक्षाओं की जानकारी देखें">Explore Examinations</a>
-  </div>
-</section>
+      <aside class="device-frame" aria-label="PREPONIX Android App Preview">
+        <div class="device-topbar">
+          <div class="device-brand">
+            <svg width="32" height="32" viewBox="0 0 128 128" aria-hidden="true">
+              <circle cx="64" cy="64" r="60" fill="#0E2F3A" stroke="#D4AF37" stroke-width="6"/>
+              <polygon points="64,25 100,41 64,56 28,41" fill="#D4AF37"/>
+              <path d="M41,47 L41,58 C41,65 87,65 87,58 L87,47 L64,57 Z" fill="#F9F4E7"/>
+              <path d="M64,66 C53,66 47,75 49,85 C50,90 55,94 56,98 L72,98 C73,94 78,90 79,85 C81,75 75,66 64,66 Z" fill="#D4AF37"/>
+            </svg>
+            <div>
+              <div class="device-brand-name">PREPONIX</div>
+              <div style="font-size:10px;color:#E8CA69;font-weight:700;">App-Synced Live Preview</div>
+            </div>
+          </div>
+          <span class="device-badge">v25.0 APK</span>
+        </div>
 
-<section class="container" id="tests">
+        <div class="mini-plan">
+          <div class="mini-plan-top">
+            <span class="mini-tag">TEST #1 30 DAYS BEFORE</span>
+            <span class="mini-price">₹39</span>
+          </div>
+          <div class="mini-title">Ai - UPSC Prelims Artificial Exam - Test #1</div>
+          <div class="mini-sub">30 Days Before UPSC • Real Pattern • All India Rank</div>
+        </div>
 
-  <div class="section-title">
-    <h2 data-en="Our Examination Plan"
-        data-hi="हमारी परीक्षा योजना">Our Examination Plan</h2>
-
-    <p data-en="Two scheduled artificial examinations for UPSC Prelims."
-       data-hi="UPSC Prelims के लिए दो निर्धारित कृत्रिम परीक्षाएँ।">
-      Two scheduled artificial examinations for UPSC Prelims.
-    </p>
-  </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <div class="test-label">TEST 1</div>
-
-      <div class="price">₹39</div>
-
-      <h3 data-en="First Artificial Examination"
-          data-hi="पहली कृत्रिम परीक्षा">First Artificial Examination</h3>
-
-      <p data-en="Scheduled 30 days before the official UPSC examination."
-         data-hi="UPSC की आधिकारिक परीक्षा से 30 दिन पहले निर्धारित।">
-        Scheduled 30 days before the official UPSC examination.
-      </p>
+        <div class="mini-plan">
+          <div class="mini-plan-top">
+            <span class="mini-tag">TEST #2 10 DAYS BEFORE</span>
+            <span class="mini-price">₹59</span>
+          </div>
+          <div class="mini-title">Ai - UPSC Prelims Artificial Exam - Test #2</div>
+          <div class="mini-sub">10 Days Before UPSC • Real Pattern • All India Rank</div>
+        </div>
+      </aside>
     </div>
+  </section>
 
-    <div class="card featured">
-      <div class="test-label">TEST 2</div>
+  <main class="container">
+    <section id="plans" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Official Examination Schedule</div>
+          <h2>UPSC Prelims Exam Plans</h2>
+        </div>
+      </div>
 
-      <div class="price">₹59</div>
+      <div class="plans-grid">
+        <article class="plan-card">
+          <div>
+            <div class="plan-top">
+              <span class="plan-tag">TEST #1 30 DAYS BEFORE</span>
+              <span class="plan-price-pill">₹39</span>
+            </div>
+            <h3 style="margin-top: 14px;">Ai - UPSC Prelims Artificial Exam - Test #1</h3>
+          </div>
 
-      <h3 data-en="Second Artificial Examination"
-          data-hi="दूसरी कृत्रिम परीक्षा">Second Artificial Examination</h3>
+          <p class="plan-desc">
+            UPSC ऑफिशियल एग्जाम से 30 दिन पहले Real UPSC Pattern Online Mock Test All India Rank
+          </p>
 
-      <p data-en="Scheduled 10 days before the official UPSC examination."
-         data-hi="UPSC की आधिकारिक परीक्षा से 10 दिन पहले निर्धारित।">
-        Scheduled 10 days before the official UPSC examination.
-      </p>
+          <div class="plan-pills">
+            <span class="plan-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>30 Days Before UPSC</span>
+            </span>
+            <span class="plan-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              <span>Real Pattern</span>
+            </span>
+          </div>
+
+          <a class="btn-gold" style="width: 100%;" href="https://github.com/testsetuofficialapp-hub/preponix/releases/latest/download/PREPONIX.apk">
+            Register &amp; Pay ₹39
+          </a>
+        </article>
+
+        <article class="plan-card">
+          <div>
+            <div class="plan-top">
+              <span class="plan-tag">TEST #2 10 DAYS BEFORE</span>
+              <span class="plan-price-pill">₹59</span>
+            </div>
+            <h3 style="margin-top: 14px;">Ai - UPSC Prelims Artificial Exam - Test #2</h3>
+          </div>
+
+          <p class="plan-desc">
+            UPSC ऑफिशियल एग्जाम से 10 दिन पहले Real UPSC Pattern Online Mock Test All India Rank
+          </p>
+
+          <div class="plan-pills">
+            <span class="plan-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>10 Days Before UPSC</span>
+            </span>
+            <span class="plan-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              <span>Real Pattern</span>
+            </span>
+          </div>
+
+          <a class="btn-gold" style="width: 100%;" href="https://github.com/testsetuofficialapp-hub/preponix/releases/latest/download/PREPONIX.apk">
+            Register &amp; Pay ₹59
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Why PREPONIX</div>
+          <h2>
+            <span class="lang-hi">प्लेटफ़ॉर्म की प्रमुख विशेषताएँ</span>
+            <span class="lang-en">Platform Highlights</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <span class="feature-tag">Real Pattern</span>
+          <h3>UPSC Prelims Focus</h3>
+          <p class="lang-hi">असली UPSC प्रारंभिक परीक्षा पैटर्न (+2.00 / -0.66 नेगेटिव मार्किंग) पर आधारित प्रश्न।</p>
+          <p class="lang-en">Questions structured strictly on the real UPSC Prelims pattern with +2.00 / -0.66 marking.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </div>
+          <span class="feature-tag">All India Rank</span>
+          <h3>National Leaderboard</h3>
+          <p class="lang-hi">सभी प्रतिभागियों के बीच अपनी सटीक All India Rank, स्कोर और परसेंटाइल देखें।</p>
+          <p class="lang-en">Compare your preparation nationwide with live All India Rank and subject-wise analytics.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          </div>
+          <span class="feature-tag">Bilingual</span>
+          <h3>हिंदी + English Medium</h3>
+          <p class="lang-hi">प्रत्येक प्रश्न और उत्तर-व्याख्या हिंदी तथा English दोनों भाषाओं में उपलब्ध।</p>
+          <p class="lang-en">Every question and explanation is presented in both Hindi and English side-by-side.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <span class="feature-tag">Digital Only</span>
+          <h3>PREPONIX APK Exclusive</h3>
+          <p class="lang-hi">दोनों ऑनलाइन मॉक टेस्ट सीधे PREPONIX Android ऐप के अंदर आयोजित होते हैं।</p>
+          <p class="lang-en">100% digital mock test delivery inside the PREPONIX Android app; zero physical shipping.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Quick Onboarding</div>
+          <h2>
+            <span class="lang-hi">PREPONIX APK डाउनलोड और इंस्टॉल कैसे करें</span>
+            <span class="lang-en">How to Download &amp; Install PREPONIX APK</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Download APK</h3>
+          <p class="lang-hi">ऊपर दिए गए <b>Download PREPONIX APK</b> बटन पर टैप करके ऐप डाउनलोड करें।</p>
+          <p class="lang-en">Tap the <b>Download PREPONIX APK</b> button above to get the latest v25.0 build.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Open &amp; Allow</h3>
+          <p class="lang-hi">डाउनलोड की गई फ़ाइल खोलें और आवश्यकता होने पर <i>Install unknown apps</i> की अनुमति दें।</p>
+          <p class="lang-en">Open the APK file and enable <i>"Install unknown apps"</i> if Android prompts you.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Create Account</h3>
+          <p class="lang-hi">अपना नाम, ईमेल और मोबाइल नंबर दर्ज करके अपना यूनिक <b>Roll Number</b> प्राप्त करें।</p>
+          <p class="lang-en">Sign up inside the app to generate your unique candidate <b>Roll Number</b>.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Join Test #1 or #2</h3>
+          <p class="lang-hi"><b>Test #1 (₹39)</b> या <b>Test #2 (₹59)</b> में रजिस्टर करें और All India Rank पाएँ।</p>
+          <p class="lang-en">Register for <b>Test #1 (₹39)</b> or <b>Test #2 (₹59)</b> and view your All India Rank.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Transparency &amp; Support</div>
+          <h2>
+            <span class="lang-hi">अक्सर पूछे जाने वाले प्रश्न</span>
+            <span class="lang-en">Frequently Asked Questions</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>क्या Test #1 (₹39) और Test #2 (₹59) में कोई डिस्काउंट कोड लागू होता है?</summary>
+          <div class="faq-body">
+            नहीं। दोनों परीक्षाओं की फीस तय (Fixed) है — Test #1 के लिए ₹39 (UPSC ऑफिशियल एग्जाम से 30 दिन पहले) और Test #2 के लिए ₹59 (UPSC ऑफिशियल एग्जाम से 10 दिन पहले)। फिलहाल कोई डिस्काउंट उपलब्ध नहीं है।
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Where are the mock tests conducted and how is access delivered?</summary>
+          <div class="faq-body">
+            Both tests are 100% digital online mock examinations conducted exclusively inside the official PREPONIX Android APK. No physical books or courier shipping are involved.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>मैं अपना PREPONIX स्टूडेंट अकाउंट डिलीट कैसे करवा सकता हूँ?</summary>
+          <div class="faq-body">
+            स्टूडेंट अपने रजिस्टर्ड ईमेल से <strong>preponix.app@gmail.com</strong> पर अकाउंट डिलीट करने का अनुरोध मेल कर सकते हैं। सत्यापन के बाद 30 दिनों के भीतर अकाउंट हटा दिया जाता है।
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <div class="disclaimer-box">
+      <strong>PREPONIX BY SANYAM KUMAR</strong> • Official Support Email: <strong>preponix.app@gmail.com</strong><br />
+      <span class="lang-hi"><strong>अस्वीकरण:</strong> PREPONIX एक स्वतंत्र शैक्षणिक मॉक-टेस्ट प्लेटफ़ॉर्म है। यह UPSC या भारत सरकार की किसी भी संस्था से संबद्ध नहीं है।<br /></span>
+      <span class="lang-en"><strong>Disclaimer:</strong> PREPONIX is an independent educational mock-test platform and is not affiliated with UPSC or any Government of India organization.</span>
     </div>
+  </main>
 
-  </div>
-
-  <div class="info">
-    <h3 data-en="Examination Features"
-        data-hi="परीक्षा की विशेषताएँ">Examination Features</h3>
-
-    <ul>
-      <li data-en="Based on the UPSC Prelims examination pattern."
-          data-hi="UPSC Prelims परीक्षा पैटर्न पर आधारित।">
-        Based on the UPSC Prelims examination pattern.
-      </li>
-
-      <li data-en="Online artificial mock examinations."
-          data-hi="ऑनलाइन कृत्रिम मॉक परीक्षाएँ।">
-        Online artificial mock examinations.
-      </li>
-
-      <li data-en="All India Rank facility."
-          data-hi="All India Rank की सुविधा।">
-        All India Rank facility.
-      </li>
-
-      <li data-en="Fixed examination fees: ₹39 and ₹59."
-          data-hi="निश्चित परीक्षा शुल्क: ₹39 और ₹59।">
-        Fixed examination fees: ₹39 and ₹59.
-      </li>
-    </ul>
-  </div>
-
-  <div class="digital">
-    <h2 data-en="100% Digital Online Service"
-        data-hi="100% डिजिटल ऑनलाइन सेवा">
-      100% Digital Online Service
-    </h2>
-
-    <p data-en="PREPONIX provides digital online examination services only. No physical products or shipping are involved."
-       data-hi="PREPONIX केवल डिजिटल ऑनलाइन परीक्षा सेवाएँ प्रदान करता है। इसमें कोई भौतिक उत्पाद या शिपिंग शामिल नहीं है।">
-      PREPONIX provides digital online examination services only. No physical products or shipping are involved.
-    </p>
-
-    <div class="trust">
-      <span data-en="✓ Digital Service"
-            data-hi="✓ डिजिटल सेवा">✓ Digital Service</span>
-
-      <span data-en="✓ Online Examination"
-            data-hi="✓ ऑनलाइन परीक्षा">✓ Online Examination</span>
-
-      <span data-en="✓ Fixed Fees"
-            data-hi="✓ निश्चित शुल्क">✓ Fixed Fees</span>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund &amp; Delivery</a>
+        <a href="delete-account.html">Account Deletion</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>&copy; 2026 PREPONIX BY SANYAM KUMAR • https://www.preponix.in</div>
     </div>
-  </div>
+  </footer>
 
-  <div class="apk">
-    <h2 data-en="Get the PREPONIX Android App"
-        data-hi="PREPONIX Android ऐप प्राप्त करें">
-      Get the PREPONIX Android App
-    </h2>
-
-    <p data-en="Access PREPONIX examinations through our Android application."
-       data-hi="हमारे Android एप्लिकेशन के माध्यम से PREPONIX परीक्षाओं का उपयोग करें।">
-      Access PREPONIX examinations through our Android application.
-    </p>
-
-    <p data-en="APK file size: Approximately 29 MB"
-       data-hi="APK फाइल का आकार: लगभग 29 MB">
-      APK file size: Approximately 29 MB
-    </p>
-
-    <a class="btn"
-       href="https://github.com/testsetuofficialapp-hub/preponix/releases/latest/download/PREPONIX.apk"
-       data-en="Download Android APK"
-       data-hi="Android APK डाउनलोड करें">
-       Download Android APK
-    </a>
-
-    <div class="notice">
-      <strong data-en="Installation Instructions"
-              data-hi="इंस्टॉल करने के निर्देश">Installation Instructions</strong>
-      <ol>
-        <li data-en="Download the APK file and open it."
-            data-hi="APK फाइल डाउनलोड करके खोलें।">
-          Download the APK file and open it.
-        </li>
-        <li data-en="If asked, allow your browser to install unknown apps in Android Settings, then return and install."
-            data-hi="यदि पूछा जाए, तो Android Settings में अपने ब्राउज़र को Unknown Apps इंस्टॉल करने की अनुमति दें। फिर वापस आकर इंस्टॉल करें।">
-          If asked, allow your browser to install unknown apps in Android Settings, then return and install.
-        </li>
-      </ol>
-      <small data-en="Only install APK files from the official PREPONIX source."
-             data-hi="APK केवल PREPONIX के आधिकारिक स्रोत से ही इंस्टॉल करें।">
-        Only install APK files from the official PREPONIX source.
-      </small>
-    </div>
-  </div>
-
-  <div class="info">
-    <h3 data-en="Important Disclaimer"
-        data-hi="महत्वपूर्ण अस्वीकरण">Important Disclaimer</h3>
-
-    <p data-en="PREPONIX is an independent educational examination practice service. It is not affiliated with, endorsed by, or associated with UPSC or the Government of India. These examinations are for practice purposes only and do not guarantee selection in UPSC."
-       data-hi="PREPONIX एक स्वतंत्र शैक्षणिक परीक्षा अभ्यास सेवा है। इसका UPSC या भारत सरकार से कोई आधिकारिक संबंध या अनुमोदन नहीं है। ये परीक्षाएँ केवल अभ्यास के लिए हैं और UPSC में चयन की कोई गारंटी नहीं देतीं।">
-      PREPONIX is an independent educational examination practice service. It is not affiliated with, endorsed by, or associated with UPSC or the Government of India. These examinations are for practice purposes only and do not guarantee selection in UPSC.
-    </p>
-  </div>
-
-</section>
-</main>
-
-<footer>
-  <div class="brand" style="justify-content:center;margin-bottom:15px;">
-    <div>
-      <div class="brand-name">PREPONIX</div>
-      <div class="brand-sub">BY SANYAM KUMAR</div>
-    </div>
-  </div>
-
-  <p data-en="Independent UPSC Prelims Online Examination Practice Service."
-     data-hi="स्वतंत्र UPSC Prelims ऑनलाइन परीक्षा अभ्यास सेवा।">
-    Independent UPSC Prelims Online Examination Practice Service.
-  </p>
-
-  <div>
-    <a href="terms-and-conditions.html"
-       data-en="Terms & Conditions"
-       data-hi="नियम एवं शर्तें">Terms & Conditions</a>
-
-    <a href="privacy-policy.html"
-       data-en="Privacy Policy"
-       data-hi="गोपनीयता नीति">Privacy Policy</a>
-
-    <a href="refund-policy.html"
-       data-en="Refund Policy"
-       data-hi="रिफंड नीति">Refund Policy</a>
-
-    <a href="delete-account.html"
-       data-en="Delete Account"
-       data-hi="अकाउंट हटाएँ">Delete Account</a>
-
-    <a href="contact.html"
-       data-en="Contact Us"
-       data-hi="संपर्क करें">Contact Us</a>
-  </div>
-
-  <p>
-    Email:
-    <a class="email" href="mailto:preponix.app@gmail.com">
-      preponix.app@gmail.com
-    </a>
-  </p>
-
-  <p>© <span id="year"></span> PREPONIX BY SANYAM KUMAR. All Rights Reserved.</p>
-</footer>
-
-<script>
-let currentLanguage = "en";
-
-function toggleLanguage() {
-  currentLanguage = currentLanguage === "en" ? "hi" : "en";
-
-  document.documentElement.lang = currentLanguage;
-
-  document.querySelectorAll("[data-en][data-hi]").forEach(element => {
-    element.textContent = element.getAttribute(
-      currentLanguage === "en" ? "data-en" : "data-hi"
-    );
-  });
-
-  document.getElementById("langLabel").textContent =
-    currentLanguage === "en" ? "English | हिंदी" : "हिंदी | English";
-
-  document.title = currentLanguage === "en"
-    ? "PREPONIX | UPSC Prelims Artificial Examination"
-    : "PREPONIX | UPSC प्रारंभिक कृत्रिम परीक्षा";
-}
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
-
+  <script>
+    function setSiteLang(lang) {
+      localStorage.setItem('preponix_lang', lang);
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setLang === lang);
+      });
+      document.querySelectorAll('.lang-hi').forEach(el => {
+        el.classList.toggle('hidden-lang', lang === 'en');
+      });
+      document.querySelectorAll('.lang-en').forEach(el => {
+        el.classList.toggle('hidden-lang', lang === 'hi');
+      });
+    }
+    const savedLang = localStorage.getItem('preponix_lang');
+    if (savedLang === 'hi' || savedLang === 'en' || savedLang === 'all') {
+      setSiteLang(savedLang);
+    }
+  </script>
 </body>
-          </html>
-    
+</html>
