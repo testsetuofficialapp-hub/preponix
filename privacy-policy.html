@@ -1,67 +1,172 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | PREPONIX</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
-  margin: 0;
-  background: #f5f7fb;
-  color: #172033;
-}
-main {
-  max-width: 850px;
-  margin: 30px auto;
-  padding: 25px;
-  background: white;
-  border-radius: 12px;
-}
-h1, h2 { color: #142b4d; }
-a { color: #087c60; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#081C23" />
+  <title>PREPONIX — Privacy Policy</title>
+  <link rel="canonical" href="https://www.preponix.in/privacy-policy.html" />
+  <link rel="icon" type="image/png" href="preponix-logo.png" />
+  <link rel="alternate icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F4F7FA; --surface: #FFFFFF; --surface-soft: #F9F4E7; --border: #D2DCE6;
+      --text-main: #0A1520; --text-body: #1E293B; --heading-color: #0E2F3A; --eyebrow-color: #8C6D14;
+      --shadow-card: 0 12px 32px rgba(8, 28, 35, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #041015; --surface: #0A2029; --surface-soft: #0E2A35; --border: rgba(212, 175, 55, 0.38);
+        --text-main: #FFFFFF; --text-body: #E6EEF5; --heading-color: #F5DF90; --eyebrow-color: #F0D26C;
+        --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.45);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg); color: var(--text-main); line-height: 1.68;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden;
+    }
+    .logo-medal { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: #0E2F3A; border: 2px solid #D4AF37; }
+    .logo-medal img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.06); }
+    .logo-medal svg { width: 100%; height: 100%; display: none; }
+    .topbar { background-color: #071920; border-bottom: 2px solid #D4AF37; position: sticky; top: 0; z-index: 60; }
+    .topbar-inner { max-width: 980px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: #FFFFFF; text-decoration: none; }
+    .brand-title { font-family: "Cinzel", serif; font-size: 19px; font-weight: 800; letter-spacing: 2px; color: #FFFFFF; line-height: 1.05; }
+    .brand-sub { font-size: 9.5px; font-weight: 700; letter-spacing: 0.9px; color: #F0D26C; text-transform: uppercase; }
+    .lang-switch { display: inline-flex; background: #0E2F3A; border: 1.5px solid #D4AF37; border-radius: 999px; padding: 3px; gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 11.5px; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer; }
+    .lang-btn.active { background: linear-gradient(135deg, #F0D26C 0%, #D4AF37 100%); color: #051318; }
+    .wrap { max-width: 900px; margin: 28px auto; padding: 0 16px; }
+    .wall-stage { position: relative; padding-left: 14px; border-left: 3px solid rgba(212, 175, 55, 0.55); }
+    .wall-slot { overflow: hidden; }
+    .wall-emerge { opacity: 0; transform: translate3d(-36px, 14px, 0); transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease-out; }
+    .wall-emerge.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+    @media (prefers-reduced-motion: reduce) { .wall-emerge { opacity: 1; transform: none; transition: none; } }
+    .card { background-color: var(--surface); border: 1px solid var(--border); border-top: 4px solid #D4AF37; border-radius: 18px; padding: 28px 24px; box-shadow: var(--shadow-card); }
+    .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.3px; color: var(--eyebrow-color); text-transform: uppercase; margin-bottom: 4px; }
+    h1 { color: var(--heading-color); font-size: 24px; font-weight: 800; margin-bottom: 10px; }
+    h2 { color: var(--heading-color); font-size: 17px; font-weight: 800; margin-top: 20px; margin-bottom: 8px; border-left: 3px solid #D4AF37; padding-left: 10px; }
+    p, li { color: var(--text-body); font-size: 14px; margin-bottom: 7px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    .notice { background-color: var(--surface-soft); border: 1px solid var(--border); border-left: 4px solid #D4AF37; padding: 14px 16px; border-radius: 12px; margin: 14px 0; font-size: 13.5px; color: var(--text-main); }
+    .card a { color: var(--heading-color); font-weight: 700; }
+    .nav { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 16px; font-size: 13.5px; }
+    .nav a { color: var(--heading-color); font-weight: 700; text-decoration: none; }
+    .nav a:hover { text-decoration: underline; }
+    footer { background: #051318; color: #E2E8F0; padding: 26px 20px; border-top: 2px solid #D4AF37; margin-top: 32px; text-align: center; font-size: 13px; }
+    .hidden-lang { display: none !important; }
+  </style>
 </head>
 <body>
-<main>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="logo-medal" style="width:40px;height:40px;">
+          <img src="preponix-logo.png" alt="PREPONIX Official Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+          <svg viewBox="0 0 128 128" aria-hidden="true">
+            <circle cx="64" cy="64" r="61" fill="#0E2F3A" stroke="#D4AF37" stroke-width="6"/>
+            <path d="M64 38 C48 38 39 50 41 64 C42 74 50 82 51 90 H77 C78 82 86 74 87 64 C89 50 80 38 64 38 Z" fill="#D4AF37"/>
+            <polygon points="64,17 97,30 64,42 31,30" fill="#081C23" stroke="#F0D26C" stroke-width="2"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">PREPONIX</div>
+          <div class="brand-sub">UPSC PRELIMS • ARTIFICIAL EXAM</div>
+        </div>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button class="lang-btn active" data-set-lang="all" onclick="setSiteLang('all')">हिंदी + EN</button>
+        <button class="lang-btn" data-set-lang="hi" onclick="setSiteLang('hi')">हिंदी</button>
+        <button class="lang-btn" data-set-lang="en" onclick="setSiteLang('en')">English</button>
+      </div>
+    </div>
+  </header>
 
-<h1>Privacy Policy – PREPONIX</h1>
-<p><strong>Last Updated:</strong> 03 December 2026</p>
+  <main class="wrap">
+    <div class="wall-stage">
+      <div class="wall-slot">
+        <div class="card wall-emerge">
+          <div class="eyebrow">Data Protection &amp; Compliance</div>
+          <h1>PREPONIX — Privacy Policy (गोपनीयता नीति)</h1>
 
-<p>PREPONIX BY SANYAM KUMAR आपकी गोपनीयता का सम्मान करता है। यह नीति बताती है कि हमारी डिजिटल शैक्षिक सेवाओं का उपयोग करते समय आपकी जानकारी कैसे संभाली जा सकती है।</p>
+          <div class="notice">
+            <strong>Effective Date:</strong> December 2026 &nbsp;|&nbsp;
+            <strong>Merchant / Operator:</strong> PREPONIX BY SANYAM KUMAR<br />
+            <strong>Website:</strong> https://www.preponix.in &nbsp;|&nbsp;
+            <strong>Support Email:</strong> preponix.app@gmail.com
+          </div>
 
-<h2>1. जानकारी का संग्रह</h2>
-<p>ऐप की सुविधाओं के उपयोग के अनुसार आपका नाम, ईमेल, अकाउंट संबंधी जानकारी, टेस्ट परिणाम और भुगतान से संबंधित जानकारी एकत्र की जा सकती है। वास्तव में केवल वही जानकारी ली जाएगी जो सेवा चलाने के लिए आवश्यक हो।</p>
+          <div class="notice">
+            <div class="lang-en"><strong>Government Non-Affiliation Disclaimer:</strong> PREPONIX is an independent educational mock-test platform and is <strong>not affiliated with UPSC</strong> or any Government of India organization.</div>
+            <div class="lang-hi"><strong>अस्वीकरण:</strong> PREPONIX एक स्वतंत्र शैक्षणिक मॉक-टेस्ट प्लेटफ़ॉर्म है। इसका <strong>UPSC या भारत सरकार</strong> से कोई संबंध नहीं है।</div>
+          </div>
 
-<h2>2. जानकारी का उपयोग</h2>
-<p>जानकारी का उपयोग अकाउंट प्रबंधन, ऑनलाइन मॉक टेस्ट, परिणाम और रैंक दिखाने, ग्राहक सहायता तथा भुगतान की पुष्टि के लिए किया जा सकता है।</p>
+          <h2>1. Information We Collect / हम कौन-सा डेटा एकत्र करते हैं</h2>
+          <ul>
+            <li class="lang-en"><strong>Candidate Account Details:</strong> Full name, email address, mobile number (optional with Google Sign-In), and an auto-generated Candidate Roll Number.</li>
+            <li class="lang-en"><strong>Examination Records:</strong> Mock test bookings, answers submitted inside the PREPONIX APK, marks, and All India Rank (AIR).</li>
+            <li class="lang-en"><strong>Support Tickets:</strong> Category, subject, message, and contact details submitted via the in-app Complaint Box or support email.</li>
+            <li class="lang-hi"><strong>खाता विवरण:</strong> पूरा नाम, ईमेल, मोबाइल नंबर (वैकल्पिक) और Candidate Roll Number।</li>
+            <li class="lang-hi"><strong>परीक्षा गतिविधि:</strong> ऑनलाइन मॉक टेस्ट के उत्तर, अंक, All India Rank (AIR) और टेस्ट बुकिंग।</li>
+            <li class="lang-hi"><strong>शिकायत विवरण:</strong> ऐप की शिकायत पेटी या ईमेल द्वारा भेजा गया विषय, संदेश और संपर्क जानकारी।</li>
+          </ul>
 
-<h2>3. भुगतान की सुरक्षा</h2>
-<p>ऑनलाइन भुगतान के लिए उपयोग किए जाने वाले भुगतान प्रदाता अपनी नीतियों के अनुसार भुगतान संबंधी जानकारी संभाल सकते हैं। PREPONIX आपके कार्ड या बैंक के पासवर्ड मांगता नहीं है।</p>
+          <h2>2. How We Use Information / डेटा का उपयोग</h2>
+          <p class="lang-en">Information is used strictly for candidate sign-in, conducting timed online mock tests inside the PREPONIX Android APK, computing All India Rank, verifying paid test access, and resolving support queries. We never sell, rent, or trade personal information.</p>
+          <p class="lang-hi">आपकी जानकारी का उपयोग केवल लॉगिन प्रमाणीकरण, ऑनलाइन मॉक टेस्ट संचालन, All India Rank गणना, पेड टेस्ट एक्सेस सत्यापन और छात्र सहायता के लिए किया जाता है। हम डेटा बेचते या किराए पर नहीं देते।</p>
 
-<h2>4. जानकारी साझा करना</h2>
-<p>सेवा उपलब्ध कराने, भुगतान संसाधित करने या कानून का पालन करने के लिए आवश्यक होने पर जानकारी संबंधित सेवा प्रदाताओं या अधिकृत संस्थाओं के साथ साझा की जा सकती है।</p>
+          <h2>3. Payment Security (Razorpay) / भुगतान सुरक्षा</h2>
+          <p class="lang-en">Paid mock test bookings — <strong>Test #1 (₹39, 30 days before UPSC)</strong> and <strong>Test #2 (₹59, 10 days before UPSC)</strong>, fixed fees with no discounts — are processed securely via <strong>Razorpay</strong> (PREPONIX BY SANYAM KUMAR). PREPONIX never collects or stores credit/debit card numbers, CVVs, net-banking passwords, or UPI PINs.</p>
+          <p class="lang-hi">पेड मॉक टेस्ट बुकिंग — <strong>Test #1 (₹39, UPSC परीक्षा से 30 दिन पहले)</strong> और <strong>Test #2 (₹59, 10 दिन पहले)</strong> — का भुगतान <strong>Razorpay</strong> (PREPONIX BY SANYAM KUMAR) के माध्यम से सुरक्षित रूप से प्रोसेस होता है। PREPONIX कोई कार्ड नंबर, CVV या UPI PIN सेव नहीं करता।</p>
 
-<h2>5. डेटा सुरक्षा</h2>
-<p>हम जानकारी की सुरक्षा के लिए उचित प्रयास करते हैं। हालांकि इंटरनेट पर डेटा भेजने या संग्रहीत करने का कोई तरीका पूर्ण सुरक्षा की गारंटी नहीं देता।</p>
+          <h2>4. Data Security &amp; Retention / डेटा सुरक्षा</h2>
+          <p class="lang-en">Data is transmitted over encrypted HTTPS/TLS connections and stored in authenticated cloud databases restricted to candidate and authorized admin workflows.</p>
+          <p class="lang-hi">सभी डेटा सुरक्षित HTTPS/TLS एन्क्रिप्शन के साथ ट्रांसफर और प्रमाणित क्लाउड डेटाबेस में सुरक्षित रखा जाता है।</p>
 
-<h2>6. डेटा हटाने का अनुरोध</h2>
-<p>आप अपना अकाउंट और उससे संबंधित जानकारी हटाने का अनुरोध <a href="mailto:preponix.app@gmail.com">preponix.app@gmail.com</a> पर ईमेल करके कर सकते हैं। कानूनी रूप से आवश्यक रिकॉर्ड सुरक्षित रखे जा सकते हैं।</p>
+          <h2>5. Account Deletion / खाता हटाना</h2>
+          <p class="lang-en">To delete your account, profile, exam results, and support complaints, email <strong>preponix.app@gmail.com</strong> from your registered email with your Roll Number. Verified requests are processed within <strong>30 days</strong>. See <a href="delete-account.html">Account Deletion Policy</a>.</p>
+          <p class="lang-hi">अपना अकाउंट व डेटा स्थायी रूप से हटाने के लिए अपने रजिस्टर्ड ईमेल से रोल नंबर सहित <strong>preponix.app@gmail.com</strong> पर ईमेल करें; सत्यापन के बाद <strong>30 दिनों</strong> में डेटा हटा दिया जाता है।</p>
 
-<h2>7. बच्चों की गोपनीयता</h2>
-<p>हमारी सेवाएँ सामान्य शैक्षिक उपयोग के लिए हैं। नाबालिग उपयोगकर्ताओं को अभिभावक की अनुमति और निगरानी में सेवाओं का उपयोग करना चाहिए।</p>
+          <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+            <a href="refund-policy.html">Refund &amp; Delivery</a>
+            <a href="delete-account.html">Account Deletion</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 
-<h2>8. नीति में बदलाव</h2>
-<p>इस नीति में बदलाव होने पर इस पेज पर नई तारीख के साथ अपडेट किया जाएगा।</p>
+  <footer>
+    &copy; 2026 PREPONIX BY SANYAM KUMAR &bull; https://www.preponix.in &bull; preponix.app@gmail.com
+  </footer>
 
-<h2>9. संपर्क</h2>
-<p><strong>PREPONIX BY SANYAM KUMAR</strong></p>
-<p>Email: <a href="mailto:preponix.app@gmail.com">preponix.app@gmail.com</a></p>
+  <script>
+    function setSiteLang(lang) {
+      localStorage.setItem('preponix_lang', lang);
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.setLang === lang));
+      document.querySelectorAll('.lang-hi').forEach(el => el.classList.toggle('hidden-lang', lang === 'en'));
+      document.querySelectorAll('.lang-en').forEach(el => el.classList.toggle('hidden-lang', lang === 'hi'));
+    }
+    const saved = localStorage.getItem('preponix_lang');
+    if (saved === 'hi' || saved === 'en' || saved === 'all') setSiteLang(saved);
 
-<p><a href="index.html">मुख्य वेबसाइट पर वापस जाएँ</a></p>
-
-</main>
+    const items = document.querySelectorAll('.wall-emerge');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+      }, { threshold: 0.01 });
+      items.forEach(el => obs.observe(el));
+    } else { items.forEach(el => el.classList.add('is-visible')); }
+  </script>
 </body>
 </html>
