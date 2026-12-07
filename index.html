@@ -72,6 +72,7 @@
       overflow-x: hidden;
     }
 
+    /* Official Circular Logo Frame (Edge-to-Edge Single Gold Ring) */
     .logo-medal {
       position: relative;
       display: inline-flex;
@@ -80,9 +81,9 @@
       border-radius: 50%;
       overflow: hidden;
       flex-shrink: 0;
-      background: radial-gradient(circle at 50% 45%, #1B4957 0%, #081C23 100%);
-      border: 2px solid var(--gold-400);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      background: transparent;
+      border: none;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
     }
 
     .logo-medal img {
@@ -90,7 +91,8 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      transform: scale(1.06);
+      transform: translate(-0.4%, -1.8%) scale(1.33);
+      transform-origin: center center;
     }
 
     .logo-medal svg {
@@ -99,6 +101,12 @@
       display: none;
     }
 
+    .hero-logo {
+      width: 88px;
+      height: 88px;
+    }
+
+    /* Solid Crisp Sticky Header (No Backdrop Blur Washout) */
     .topbar {
       background-color: #071920;
       border-bottom: 2px solid var(--gold-400);
@@ -193,6 +201,7 @@
       color: #051318;
     }
 
+    /* Executive Hero */
     .hero {
       position: relative;
       overflow: hidden;
@@ -243,6 +252,7 @@
       background: #10B981;
     }
 
+    /* Crisp Solid White Title (Never Transparent Gradient Text) */
     .hero h1 {
       font-family: "Cinzel", serif;
       font-size: clamp(32px, 5vw, 50px);
@@ -335,6 +345,7 @@
       font-weight: 600;
     }
 
+    /* App Showcase Mockup Card */
     .device-frame {
       background: linear-gradient(160deg, #0C252E 0%, #06161C 100%);
       border: 2px solid #D4AF37;
@@ -420,6 +431,7 @@
       color: #E2E8F0;
     }
 
+    /* Main Container with Phone-Bezel Wall Reveal Stage */
     .container {
       max-width: 1140px;
       margin: 0 auto;
@@ -444,6 +456,7 @@
       pointer-events: none;
     }
 
+    /* Scroll Reveal: Text & Cards Emerge Out of the Left Phone Wall When Scrolling Up */
     .wall-slot {
       overflow: hidden;
     }
@@ -471,7 +484,9 @@
     .section { margin-bottom: 48px; }
     .section:last-child { margin-bottom: 10px; }
 
-    .section-header { margin-bottom: 22px; }
+    .section-header {
+      margin-bottom: 22px;
+    }
 
     .section-eyebrow {
       font-size: 11.5px;
@@ -489,6 +504,7 @@
       line-height: 1.25;
     }
 
+    /* Exam Plan Cards (No Web Payment/Register Buttons) */
     .plans-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -581,6 +597,7 @@
       border-top: 1px solid rgba(255, 255, 255, 0.16);
     }
 
+    /* Feature Grid */
     .features-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -630,6 +647,7 @@
       color: var(--text-body);
     }
 
+    /* Install Steps */
     .steps-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -671,6 +689,7 @@
       color: var(--text-body);
     }
 
+    /* FAQ Accordion */
     .faq-list {
       display: grid;
       gap: 12px;
@@ -771,6 +790,9 @@
       .hero-metrics { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .wall-stage { padding-left: 12px; }
+      .hero-identity { gap: 14px; }
+      .hero-logo { width: 68px; height: 68px; }
+      .hero-kicker { font-size: 9.5px; letter-spacing: 0.7px; padding: 4px 10px; white-space: nowrap; }
     }
   </style>
 </head>
@@ -778,7 +800,7 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <span class="logo-medal" style="width:44px;height:44px;">
+        <span class="logo-medal" style="width:48px;height:48px;">
           <img src="preponix-logo.png" alt="PREPONIX Official Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
           <svg viewBox="0 0 128 128" aria-hidden="true">
             <defs>
@@ -828,7 +850,7 @@
     <div class="hero-grid">
       <div>
         <div class="hero-identity">
-          <span class="logo-medal" style="width:82px;height:82px;border-width:3px;">
+          <span class="logo-medal hero-logo">
             <img src="preponix-logo.png" alt="PREPONIX Official Crest Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <svg viewBox="0 0 128 128" aria-hidden="true">
               <defs>
@@ -900,7 +922,7 @@
       <aside class="device-frame" aria-label="PREPONIX Android App Preview">
         <div class="device-topbar">
           <div class="device-brand">
-            <span class="logo-medal" style="width:36px;height:36px;">
+            <span class="logo-medal" style="width:38px;height:38px;">
               <img src="preponix-logo.png" alt="PREPONIX Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
               <svg viewBox="0 0 128 128" aria-hidden="true">
                 <circle cx="64" cy="64" r="61" fill="#0B2B36" stroke="#D4AF37" stroke-width="6"/>
@@ -939,6 +961,7 @@
 
   <main class="container">
     <div class="wall-stage">
+      <!-- Exam Plans Section -->
       <section id="plans" class="section">
         <div class="wall-slot">
           <div class="section-header wall-emerge">
@@ -1008,6 +1031,7 @@
         </div>
       </section>
 
+      <!-- Highlights Section -->
       <section id="highlights" class="section">
         <div class="wall-slot">
           <div class="section-header wall-emerge">
@@ -1070,6 +1094,7 @@
         </div>
       </section>
 
+      <!-- Install Steps Section -->
       <section id="install" class="section">
         <div class="wall-slot">
           <div class="section-header wall-emerge">
@@ -1117,6 +1142,7 @@
         </div>
       </section>
 
+      <!-- FAQ Section -->
       <section id="faq" class="section">
         <div class="wall-slot">
           <div class="section-header wall-emerge">
@@ -1201,6 +1227,7 @@
       setSiteLang(savedLang);
     }
 
+    /* Smooth Emerge-From-Phone-Wall Scroll Reveal */
     const emergeItems = document.querySelectorAll('.wall-emerge');
     if ('IntersectionObserver' in window) {
       const wallObserver = new IntersectionObserver((entries) => {
