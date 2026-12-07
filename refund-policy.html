@@ -32,8 +32,8 @@
       background-color: var(--bg); color: var(--text-main); line-height: 1.68;
       -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden;
     }
-    .logo-medal { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: #0E2F3A; border: 2px solid #D4AF37; }
-    .logo-medal img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.06); }
+    .logo-medal { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: transparent; border: none; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); }
+    .logo-medal img { width: 100%; height: 100%; object-fit: cover; display: block; transform: translate(-0.4%, -1.8%) scale(1.33); transform-origin: center center; }
     .logo-medal svg { width: 100%; height: 100%; display: none; }
     .topbar { background-color: #071920; border-bottom: 2px solid #D4AF37; position: sticky; top: 0; z-index: 60; }
     .topbar-inner { max-width: 980px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
@@ -67,7 +67,7 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <span class="logo-medal" style="width:40px;height:40px;">
+        <span class="logo-medal" style="width:44px;height:44px;">
           <img src="preponix-logo.png" alt="PREPONIX Official Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
           <svg viewBox="0 0 128 128" aria-hidden="true">
             <circle cx="64" cy="64" r="61" fill="#0E2F3A" stroke="#D4AF37" stroke-width="6"/>
